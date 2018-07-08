@@ -52,4 +52,6 @@ This following code tells there is a redux store used in your app.
 
 ## Storage
 Finally, this stores the todos in localstorage and passes to redux store on start of the app and stores the todo changes thru' subscribe(..) method of redux store. 
-At some point as time permits, a REST API or graphql served API will serve the todos with a MERN stack. 
+At some point as time permits, a REST API or graphql served API will serve the todos with a MERN stack.
+
+As a phased approach, first I created the react app with todos stored in a plain in memory array. So, you might find some commented code which I intenionally left out and not removed. Later I added Redux for state management. 
